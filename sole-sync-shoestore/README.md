@@ -86,6 +86,7 @@ sole-sync-shoestore/
 - **Node.js** (v18 or higher)
 - **npm** or **yarn**
 - **Git**
+- **serve** (will be installed automatically via npx)
 
 ### Frontend Setup
 
@@ -109,10 +110,11 @@ sole-sync-shoestore/
    VITE_API_URL=http://localhost:4000
    ```
 
-4. **Start the development server**
+4. **Build and serve the application**
 
    ```bash
-   npm run dev
+   npm run build
+   npx serve -s dist -l 8080
    ```
 
    The application will be available at `http://localhost:8080`
@@ -183,7 +185,8 @@ sole-sync-shoestore/
 ```bash
 # Terminal 1 - Frontend
 cd sole-sync-shoestore
-npm run dev
+npm run build
+npx serve -s dist -l 8080
 
 # Terminal 2 - Backend
 cd backend2
@@ -210,8 +213,8 @@ npm run start:dev
 ### Frontend
 
 ```bash
-npm run dev          # Start development server
 npm run build        # Build for production
+npx serve -s dist -l 8080  # Serve built application
 npm run preview      # Preview production build
 npm run lint         # Run ESLint
 ```

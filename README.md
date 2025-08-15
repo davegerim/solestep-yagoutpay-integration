@@ -37,7 +37,8 @@ Yagout-pay-project/
 ```bash
 cd sole-sync-shoestore
 npm install
-npm run dev
+npm run build
+npx serve -s dist -l 8080
 ```
 
 ### Backend Setup
